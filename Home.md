@@ -11,3 +11,5 @@
 
 * In depth documentation on every (or even most) of the files
 * Exact or detailed information on anything
+
+[Roadmap](https://github.com/Biblink/biblink-frontend/wiki/Roadmap)
