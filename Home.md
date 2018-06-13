@@ -13,4 +13,5 @@
 * Exact or detailed information on anything
 
 [Roadmap](https://github.com/Biblink/biblink-frontend/wiki/Roadmap)
+
 [Status](https://github.com/Biblink/biblink-frontend/wiki/Status---Where-We're-Going)
