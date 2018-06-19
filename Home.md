@@ -14,4 +14,4 @@
 
 [Roadmap](https://github.com/Biblink/biblink-frontend/wiki/Roadmap)
 
-[Status](https://github.com/Biblink/biblink-frontend/wiki/Status---Where-We're-Going)
+[Status](https://github.com/Biblink/biblink-frontend/wiki/Status-and-Where-We're-Going)
