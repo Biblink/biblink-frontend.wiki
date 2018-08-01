@@ -1,4 +1,4 @@
-Current project version: Alpha 1.0.0
+Current project version: Alpha 1.1.0
 
 Plan for future alpha releases:
 
