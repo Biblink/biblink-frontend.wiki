@@ -11,8 +11,7 @@ Plan for future alpha releases:
     - Allow "verses" and "links" lists in posts to be collapsed 
 	
 ### a1.1.x
-
-    -! Implement shared calendar 
+ 
     -! Notification system
     -! Mobile optimization of existing features and pages
     - Improve method and design of creating a study
@@ -35,10 +34,9 @@ Plan for future alpha releases:
         - Filter dashboard by study (if in multiple studies)
     -! Identify methods of bug reporting for issue discovery
     -! Determine testing environment and implementation
-    - Implement a way for future a/b testing and user feedback
+
+### a1.4.x
+
+    -! Implement shared calendar
     - Implement a potential FAQ or customer support system
-
-
-
-
-
+    - Implement a way for future a/b testing and user feedback
