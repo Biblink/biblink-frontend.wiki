@@ -1,4 +1,4 @@
-## This page will give you a grand tour of the frontend code. 
+## Currently Deprecated
 
 Starting with the root file structure:
 
