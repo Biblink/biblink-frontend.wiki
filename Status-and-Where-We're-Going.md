@@ -1,8 +1,8 @@
-Current project version: Alpha 1.1.0
+Current project version: Alpha 1.2.x
 
 Plan for future alpha releases:
 
-### a1.0.x
+### ~~a1.0.x~~
 
     -! Create user types: administrators, study leaders, normal users
     - Ensure stability and function of core features
@@ -10,7 +10,7 @@ Plan for future alpha releases:
     - Add placeholders for empty pages ("About", all the links at the bottom of the homepage, etc.)
     - Allow "verses" and "links" lists in posts to be collapsed 
 	
-### a1.1.x
+### ~~a1.1.x~~
  
     -! Notification system
     -! Mobile optimization of existing features and pages
