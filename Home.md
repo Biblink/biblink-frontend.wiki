@@ -1,17 +1,6 @@
-# Welcome to the biblink-frontend wiki!
+# Wiki
 
-### What this wiki is:
+[Documentation you will want if you work on this project](https://github.com/Biblink/biblink-frontend/wiki/Relevant-Documentation)
+[Version Forecast](https://github.com/Biblink/biblink-frontend/wiki/Version-Forecast)
 
-* A general roadmap!
-    * Where we are
-    * What's around us
-    * Where we're going
-
-### What this wiki **isn't**:
-
-* In depth documentation on every (or even most) of the files
-* Exact or detailed information on anything
-
-[Roadmap](https://github.com/Biblink/biblink-frontend/wiki/Roadmap)
-
-[Status](https://github.com/Biblink/biblink-frontend/wiki/Status-and-Where-We're-Going)
+If you have a specific problem please create an issue and a primary developer will try to help you solve it.  
