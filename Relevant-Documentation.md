@@ -22,7 +22,7 @@
 ## Miscellaneous and Developer Tools
 * [Node Package Manager (npm)](https://docs.npmjs.com/)
 * [Git](https://git-scm.com/doc)
-* [Git Commit Style format](for automated change-log)](https://conventionalcommits.org/)
+* [Git Commit Style format(for automated change-log)](https://conventionalcommits.org/)
 * [Rx.js](http://reactivex.io/rxjs/manual/overview.html#introduction)
 * [Firebase Functions package.json](https://github.com/Biblink/biblink-backend/blob/master/firebase-functions/functions/package.json)
 * [Frontend package.json](https://github.com/Biblink/biblink-frontend/blob/master/package.json)
