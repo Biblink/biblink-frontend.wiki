@@ -37,6 +37,5 @@ Plan for future alpha releases:
 
 ### a1.4.x
 
-    -! Implement shared calendar
     - Implement a potential FAQ or customer support system
     - Implement a way for future a/b testing and user feedback
